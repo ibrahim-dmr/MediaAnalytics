@@ -40,24 +40,19 @@ Interactive dashboard to explore trends and KPIs by category, traffic source, de
 
 🔹 Project Structure
 media-analytics-dashboard/
-│
 ├── data/
-│   ├── sessions.csv
-│   ├── content.csv
-│   ├── page_interactions.csv
-│   └── ad_campaigns.csv
-│
+│ ├── sessions.csv
+│ ├── content.csv
+│ ├── page_interactions.csv
+│ └── ad_campaigns.csv
 ├── python/
-│   ├── generate_data.py
-│   └── import_csv_to_sql.py
-│
+│ ├── generate_data.py
+│ └── import_csv_to_sql.py
 ├── sql/
-│   ├── create_tables.sql
-│   └── analytics_queries.sql
-│
+│ ├── create_tables.sql
+│ └── analytics_queries.sql
 ├── powerbi/
-│   └── media_analytics_dashboard.pbix
-│
+│ └── media_analytics_dashboard.pbix
 └── README.md
 
 🔹 Key Metrics / KPIs
